@@ -1,4 +1,4 @@
-`|➜ mamba install gdal
+```|➜ mamba install gdal
 
 Looking for: ['gdal']
 
@@ -523,4 +523,4 @@ The following packages are incompatible
    │  └─ r-base >=4.1,<4.2.0a0 , which can be installed (as previously explained);
    └─ rstudio-desktop [2022.07.1|2022.07.2|2022.12.0] would require
       └─ quarto >=1.1.145,<1.2.0a0 , which does not exist (perhaps a missing channel).
-`
+```
