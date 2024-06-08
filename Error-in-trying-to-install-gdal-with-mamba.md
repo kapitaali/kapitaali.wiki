@@ -1,5 +1,8 @@
 I don't know where else to put this. So I'm gonna put it here. 
 
+I don't even know what that gdal is and why is it a dependency, but I tried to install the `leaflet` package for CRAN R. I have a separate R environment for it. It's been working fine otherwise. 
+
+
 ```|➜ mamba install gdal
 
 Looking for: ['gdal']
